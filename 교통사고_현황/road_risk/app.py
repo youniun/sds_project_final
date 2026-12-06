@@ -8,7 +8,7 @@ from analysis import ROOT, SIZES, load_data, metrics, validate, regional_data
 from atlas import region_map
 
 st.set_page_config(page_title="교통사고 현황", layout="wide")
-BLUE, RUST, INK, GRID = "#356C89", "#B45332", "#202B35", "#DFE4E3"
+base, BLUE, RUST, INK, GRID = 'light', "#356C89", "#B45332", "#202B35", "#DFE4E3"
 REPORT = "https://www.molit.go.kr/USR/policyData/dtl.jsp?id=4852"
 TAAS = "https://taas.koroad.or.kr/sta/acs/gus/selectTfcacdOccrrncSttusAnnual.do?menuId=WEB_KMP_OVT_MVT_TAC_TOA"
 REGIONS = "https://mods.go.kr/boardDownload.es?bid=12310&list_no=443090&seq=1"
